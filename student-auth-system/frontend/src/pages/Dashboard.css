@@ -1,0 +1,104 @@
+.dashboard-container {
+  padding: 40px 20px;
+  min-height: 100vh;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard-header h1 {
+  color: #333;
+  margin: 0;
+  font-weight: 600;
+}
+
+.dashboard-card {
+  background: white;
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+}
+
+.dashboard-card .card-body {
+  padding: 30px;
+}
+
+.profile-section {
+  padding: 20px;
+}
+
+.profile-section h4 {
+  color: #333;
+  margin-bottom: 25px;
+  font-weight: 600;
+}
+
+.profile-info {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.profile-info p {
+  margin-bottom: 15px;
+  color: #555;
+  font-size: 16px;
+}
+
+.profile-info strong {
+  color: #333;
+}
+
+.profile-info p:last-child {
+  margin-bottom: 0;
+}
+
+.dashboard-card .form-control,
+.dashboard-card .form-select {
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  padding: 10px 15px;
+  font-size: 14px;
+}
+
+.dashboard-card .form-control:focus,
+.dashboard-card .form-select:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+}
+
+.dashboard-card .btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: none;
+  padding: 10px 20px;
+  font-weight: 600;
+}
+
+.dashboard-card .btn-primary:hover {
+  background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+}
+
+.nav-tabs .nav-link {
+  color: #666;
+  border: none;
+  border-bottom: 2px solid transparent;
+}
+
+.nav-tabs .nav-link.active {
+  color: #667eea;
+  border-bottom: 2px solid #667eea;
+  background: none;
+}
+
+.nav-tabs .nav-link:hover {
+  border-bottom-color: #667eea;
+}
